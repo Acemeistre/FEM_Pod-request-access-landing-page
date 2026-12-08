@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
   <link rel="stylesheet" href="styles.css" type="text/css">
-  <script href="index.js" defer></script>
+  <script src="index.js" defer></script>
   <title>Frontend Mentor | Pod request access landing page</title>
 </head>
+
 <body>
-  Publish your podcasts everywhere.
-
-  Upload your audio to Pod with a single click. We’ll then distribute your podcast to Spotify, 
-  Apple Podcasts, Google Podcasts, Pocket Casts and more!
-
-  Request access
+  <header>
+    <img class="logo" src="assets/desktop/logo.svg" alt="Pod logo" />
+    <div class="image-container">
+      <picture>
+        <source srcset="assets/mobile/image-host.jpg" media="(max-width: 767px)" />
+        <source srcset="assets/tablet/image-host.jpg" media="(max-width: 1023px)" />
+        <img src="assets/desktop/image-host.jpg" alt="picture of host talking into microphone" />
+      </picture>
+    </div>
+  </header>
+  <main>
+    <h1 class="hero-header">Publish your podcasts <span>everywhere.</span></h1>
+    <p class="hero-text">Upload your audio to Pod with a single click. We’ll then distribute your podcast to Spotify,
+      Apple Podcasts, Google Podcasts, Pocket Casts and more!</p>
+    <div class="media-container">
+      <img class="media-icon" src="assets/desktop/spotify.svg" alt="" />
+      <img class="media-icon" src="assets/desktop/apple-podcasts.svg" alt="" />
+      <img class="media-icon" src="assets/desktop/google-podcasts.svg" alt="" />
+      <img class="media-icon" src="assets/desktop/pocket-casts.svg" alt="" />
+    </div>
+    <form class="request-wrapper" novalidate>
+      <label for="email" class="sr-only">Email Address</label>
+      <input type="email" id="email" placeholder="Email address" aria-describedby="error" aria-invalid="false" />
+      <button aria-label="Submit-email" type="submit">Request access</button>
+    </form>
+    <p class="error-msg" id="error" aria-live="polite">Oops! Please check your email</p>
+  </main>
 </body>
+
 </html>
