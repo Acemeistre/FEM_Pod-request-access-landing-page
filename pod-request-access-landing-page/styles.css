@@ -46,7 +46,7 @@ body {
 }
 
 .logo {
-    margin: var(--spacing-700) 0;
+    margin-bottom: var(--spacing-700);
 }
 
 picture {
@@ -103,4 +103,70 @@ picture {
 .media-icon {
     height: 0.9rem;
     width: auto;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    font-family: inherit;
+    color: var(--color-white);
+    padding: var(--spacing-200) var(--spacing-400);
+    background: var(--color-blue-900);
+    border: 2px solid transparent;
+    width: 100%;
+    border-radius: var(--spacing-400);
+    margin: .5rem 0;
+}
+
+input::placeholder {
+    font-family: inherit;
+    font-size: var(--font-small);
+    font-weight: 600;
+}
+
+input:focus-visible {
+    outline: 2px solid var(--color-blue-900);
+    outline-offset: 2px;
+}
+
+button {
+    font-family: inherit;
+    padding: var(--spacing-200) var(--spacing-400);
+    background: var(--color-green);
+    border: none;
+    width: 100%;
+    border-radius: var(--spacing-400);
+    font-weight: 800;
+    margin: .5rem 0;
+}
+
+button:hover,
+button:focus-visible {
+    cursor: pointer;
+    outline: 2px solid var(--color-green);
+    outline-offset: 2px;
+    background-color: color-mix(var(--color-green) 60%, white)
+}
+
+form.error input {
+    border: 2px solid var(--color-red);
+}
+
+.error-msg.error {
+    color: var(--color-red);
+    font-weight: 700;
+    font-size: var(--font-tiny);
+    margin: 0;
+    text-align: center;
 }
