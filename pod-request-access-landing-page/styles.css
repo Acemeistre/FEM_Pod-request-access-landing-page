@@ -173,10 +173,22 @@ form.error input {
 
 @media (min-width: 768px) {
     body {
-        padding: var(--spacing-500);
+        padding: 0;
         align-items: flex-start;
-
     }
+
+    .image-container::after {
+        content: url("assets/desktop/bg-pattern-dots.svg");
+        position: absolute;
+        bottom: -3.5rem;
+        right: .5rem;
+    }
+
+    .logo {
+        padding: 0 var(--spacing-1100) var(--spacing-1100) var(--spacing-500);
+        margin: 0
+    }
+
 
     .hero-header {
         font-size: var(--font-oversize);
@@ -190,6 +202,7 @@ form.error input {
     .hero-text {
         font-size: var(--font-standard);
         line-height: var(--spacing-300);
+        margin: var(--spacing-300) var(--spacing-1300) var(--spacing-200) 0;
     }
 
     .image-container {
@@ -200,8 +213,8 @@ form.error input {
         top: 0;
         right: 0;
         opacity: 100%;
-        width: 60%;
-        height: auto;
+        width: 30rem;
+        height: 50rem;
     }
 
     .image-container img {
@@ -211,24 +224,21 @@ form.error input {
         object-fit: cover;
     }
 
-    picture {
-        display: fixed;
-    }
-
     main {
         display: flex;
         flex-direction: column;
         place-items: flex-start;
-        width: 65%;
         background-color: var(--color-blue-950);
-
+        width: 100%;
+        max-width: 39.7rem;
+        padding: 5.5rem 2.75rem 5rem;
     }
 
     .media-container {
         order: 1;
         justify-content: left;
         gap: 2.5rem;
-        margin: var(--spacing-300) 0;
+        margin: var(--spacing-200) 0;
     }
 
     .media-icon {
@@ -239,16 +249,18 @@ form.error input {
     form {
         flex-direction: row;
         align-items: center;
-        width: 100%;
+        width: 85%;
         background: var(--color-blue-900);
+        border: 2px solid transparent;
         border-radius: var(--spacing-400);
-        padding: 0 var(--spacing-100);
-        margin: var(--spacing-500) 0 0;
+        padding: 0 .25rem;
+        margin: var(--spacing-300) 0 0;
     }
 
     input {
         background: transparent;
         margin: 0;
+        
     }
 
     form.error {
@@ -257,6 +269,12 @@ form.error input {
 
     form.error input {
         border: 2px solid transparent;
+    }
+
+    button {
+        width: auto;
+        white-space: nowrap;
+        margin: .25rem 0;
     }
 
     .error-msg.error {
