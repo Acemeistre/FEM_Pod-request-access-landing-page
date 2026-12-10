@@ -156,7 +156,7 @@ button:focus-visible {
     cursor: pointer;
     outline: 2px solid var(--color-green);
     outline-offset: 2px;
-    background-color: color-mix(var(--color-green) 60%, white)
+    background-color: color-mix(in srgb, var(--color-green) 60%, white);
 }
 
 form.error input {
@@ -181,14 +181,13 @@ form.error input {
         content: url("assets/desktop/bg-pattern-dots.svg");
         position: absolute;
         bottom: -3.5rem;
-        right: .5rem;
+        right: -7.5rem;
     }
 
     .logo {
         padding: 0 var(--spacing-1100) var(--spacing-1100) var(--spacing-500);
         margin: 0
     }
-
 
     .hero-header {
         font-size: var(--font-oversize);
@@ -206,15 +205,13 @@ form.error input {
     }
 
     .image-container {
-        justify-content: flex-end;
         position: absolute;
         left: auto;
         bottom: auto;
         top: 0;
         right: 0;
-        opacity: 100%;
         width: 30rem;
-        height: 50rem;
+        height: 52rem;
     }
 
     .image-container img {
@@ -231,7 +228,7 @@ form.error input {
         background-color: var(--color-blue-950);
         width: 100%;
         max-width: 39.7rem;
-        padding: 5.5rem 2.75rem 5rem;
+        padding: 5.5rem 2.75rem 1rem;
     }
 
     .media-container {
@@ -260,8 +257,12 @@ form.error input {
     input {
         background: transparent;
         margin: 0;
-        
     }
+
+    input:focus-visible {
+        outline: none;
+    }
+
 
     form.error {
         border: 2px solid var(--color-red);
@@ -279,5 +280,54 @@ form.error input {
 
     .error-msg.error {
         margin: var(--spacing-100) var(--spacing-500);
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        position: relative;
+        justify-content: center;
+        max-width: 90rem;
+        margin: 0 auto;
+        padding: 0 0 0 4rem;
+    }
+
+    .logo {
+        padding: 0;
+        margin-top: 6rem;
+    }
+
+    .image-container {
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        width: 61vw;
+        max-width: 55.5rem;
+        height: 48rem;
+    }
+
+    .image-container::after {
+        right: .4rem;
+    }
+
+    main {
+        margin-top: 11rem;
+        max-width: 45.2rem;
+        padding: 5.5rem 3.5rem 6rem 0;
+    }
+
+    .hero-text {
+        max-width: 27.8rem;
+        margin: var(--spacing-300) 0 var(--spacing-500);
+    }
+
+    form {
+        max-width: 26.7rem;
+        width: 100%;
+        margin: 0;
+    }
+
+    .media-container {
+        margin: var(--spacing-800) 0 0;
     }
 }
