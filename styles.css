@@ -126,7 +126,7 @@ input {
     border: 2px solid transparent;
     width: 100%;
     border-radius: var(--spacing-400);
-    margin: .5rem 0;
+    margin: var(--spacing-100) 0;
 }
 
 input::placeholder {
@@ -148,7 +148,7 @@ button {
     width: 100%;
     border-radius: var(--spacing-400);
     font-weight: 800;
-    margin: .5rem 0;
+    margin: var(--spacing-100) 0;
 }
 
 button:hover,
@@ -228,13 +228,13 @@ form.error input {
         background-color: var(--color-blue-950);
         width: 100%;
         max-width: 39.7rem;
-        padding: 5.5rem 2.75rem 1rem;
+        padding: var(--spacing-1100) 2.75rem var(--spacing-200);
     }
 
     .media-container {
         order: 1;
         justify-content: left;
-        gap: 2.5rem;
+        gap: var(--spacing-500);
         margin: var(--spacing-200) 0;
     }
 
@@ -263,6 +263,10 @@ form.error input {
         outline: none;
     }
 
+    form:focus-within {
+        outline: 2px solid var(--color-blue-300);
+        outline-offset: 2px;
+    }
 
     form.error {
         border: 2px solid var(--color-red);
@@ -289,7 +293,7 @@ form.error input {
         justify-content: center;
         max-width: 90rem;
         margin: 0 auto;
-        padding: 0 0 0 4rem;
+        padding: 0 0 0 var(--spacing-800);
     }
 
     .logo {
@@ -313,7 +317,7 @@ form.error input {
     main {
         margin-top: 11rem;
         max-width: 45.2rem;
-        padding: 5.5rem 3.5rem 6rem 0;
+        padding: var(--spacing-1100) var(--spacing-700) 6rem 0;
     }
 
     .hero-text {
